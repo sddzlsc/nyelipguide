@@ -110,6 +110,11 @@ export default function DownloadPage() {
             langsung main. Kamu tetap membutuhkan nama panggilan untuk
             mengirim skor ke papan peringkat.
           </p>
+          <p>
+            Kalau yang kamu cari adalah &ldquo;simulator macet&rdquo;-nya,
+            baca juga{" "}
+            <Link href="/nyelip-simulator/">penjelasan istilah Nyelip simulator</Link>.
+          </p>
         </ContentSection>
 
         <ContentSection id="tautan" title="Cara main sekarang, tanpa unduh">

@@ -39,8 +39,8 @@ export const ROUTES: RouteInfo[] = [
     city: "Jakarta",
     code: "JKT",
     name: "TB Simatupang",
-    h1: "Nyelip TB Simatupang: Rute Jakarta, Skor & Hadiah",
-    metaTitle: "Nyelip TB Simatupang: Rute Jakarta, Skor & Hadiah",
+    h1: "Nyelip TB Simatupang: Terobos Macet Jakarta, Skor & Hadiah",
+    metaTitle: "Nyelip TB Simatupang: Terobos Macet Jakarta, Skor & Hadiah",
     metaDescription:
       "Panduan rute Nyelip TB Simatupang: dari Lebak Bulus ke Pasar Rebo, kontrol, hitungan poin, dan syarat hadiah Rp200.000. Bukan situs resmi.",
     excerpt:
@@ -130,8 +130,8 @@ export const ROUTES: RouteInfo[] = [
     city: "Bandung",
     code: "BDG",
     name: "Kopo",
-    h1: "Nyelip Kopo Bandung: Rute, Kontrol & Papan Skor",
-    metaTitle: "Nyelip Kopo Bandung: Rute, Kontrol & Papan Skor",
+    h1: "Nyelip Kopo Bandung: Terobos Macet, Rute & Papan Skor",
+    metaTitle: "Nyelip Kopo Bandung: Terobos Macet, Rute & Papan Skor",
     metaDescription:
       "Panduan rute Nyelip Kopo di Bandung: cara buka rute resmi, kontrol, aturan poin, dan status hadiah. Papan skor Kopo terpisah dari Jakarta.",
     excerpt:
@@ -210,8 +210,8 @@ export const ROUTES: RouteInfo[] = [
     city: "Surabaya",
     code: "SBY",
     name: "Tunjungan",
-    h1: "Nyelip Surabaya: Rute Tunjungan & Cara Main",
-    metaTitle: "Nyelip Surabaya: Rute Tunjungan & Cara Main",
+    h1: "Nyelip Surabaya: Terobos Macet Tunjungan & Cara Main",
+    metaTitle: "Nyelip Surabaya: Terobos Macet Tunjungan & Cara Main",
     metaDescription:
       "Panduan rute Nyelip Surabaya dari Bundaran Waru depan CITO sampai Jalan Tunjungan: kontrol, aturan skor, dan papan peringkat terpisah.",
     excerpt:
@@ -287,8 +287,8 @@ export const ROUTES: RouteInfo[] = [
     city: "Medan",
     code: "MDN",
     name: "Medan–Binjai",
-    h1: "Nyelip Medan–Binjai: Rute, Kontrol & Papan Skor",
-    metaTitle: "Nyelip Medan–Binjai: Rute, Kontrol & Papan Skor",
+    h1: "Nyelip Medan–Binjai: Terobos Macet, Rute & Papan Skor",
+    metaTitle: "Nyelip Medan–Binjai: Terobos Macet, Rute & Papan Skor",
     metaDescription:
       "Panduan rute Nyelip Medan–Binjai: pintu masuk resmi, kontrol HP dan PC, aturan poin dasar, dan status hadiah. Papan skor Medan terpisah.",
     excerpt:

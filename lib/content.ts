@@ -125,7 +125,7 @@ export const QUICK_FACTS = [
 export const HOME_FAQS = [
   {
     q: "Apa itu Nyelip! game?",
-    a: "NYELIP! adalah game motor gratis yang dimainkan langsung di browser. Pemain menyelinap di antara kendaraan, menjaga poin, lalu mengirim skor ke papan peringkat tiap kota. Game ini dibuat oleh studio Indonesia INSYNTIVE dan dipopulerkan Dhany Indraswara pada 23 Desember 2026.",
+    a: "NYELIP! adalah game motor gratis yang dimainkan langsung di browser. Pemain menyelinap di antara kendaraan, menjaga poin, lalu mengirim skor ke papan peringkat tiap kota. Game ini dibuat oleh studio Indonesia INSYNTIVE dan dipopulerkan Dhany Indraswara pada 23 Desember 2026. Di pencarian, permainan ini juga sering disebut 'Nyelip simulator' atau 'Nyelip terobos macet'.",
   },
   {
     q: "Apakah Nyelip! bisa dimainkan di HP dan PC?",

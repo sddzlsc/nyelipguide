@@ -35,6 +35,7 @@ export const FOOTER_GUIDES = [
   { href: "/motor-nyelip/", label: "Pilihan motor" },
   { href: "/tips-skor-tinggi/", label: "Tips skor tinggi" },
   { href: "/nyelip-download/", label: "Download & APK" },
+  { href: "/nyelip-simulator/", label: "Nyelip simulator" },
 ] as const;
 
 export const FOOTER_EXPLORE = [

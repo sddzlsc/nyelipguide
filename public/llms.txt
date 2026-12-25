@@ -31,6 +31,7 @@ English page: https://nyelipguide.com/en/
 - [Score rules, calculator, prize](https://nyelipguide.com/skor-dan-hadiah/): verified rules, original basic score calculator, official prize conditions.
 - [High-score tips](https://nyelipguide.com/tips-skor-tinggi/): time-value math and practice routine.
 - [Download / APK clarification](https://nyelipguide.com/nyelip-download/): browser game, no verified official APK as of 2026-12-25.
+- [Nyelip simulator explainer](https://nyelipguide.com/nyelip-simulator/): answers the Google-suggested terms “nyelip simulator”, “nyelip terobos macet” and “nyelip simulator download”; explains the browser game and the lack of a verified official APK or mod.
 - [FAQ](https://nyelipguide.com/faq/)
 - [Update log](https://nyelipguide.com/update/)
 - [About & editorial method](https://nyelipguide.com/tentang/)

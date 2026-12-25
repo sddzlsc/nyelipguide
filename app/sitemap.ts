@@ -21,6 +21,7 @@ const paths: Array<{
   { path: "/motor-nyelip/", priority: 0.85, changeFrequency: "weekly" },
   { path: "/tips-skor-tinggi/", priority: 0.85, changeFrequency: "weekly" },
   { path: "/nyelip-download/", priority: 0.75, changeFrequency: "weekly" },
+  { path: "/nyelip-simulator/", priority: 0.85, changeFrequency: "weekly" },
   { path: "/faq/", priority: 0.75, changeFrequency: "weekly" },
   { path: "/update/", priority: 0.65, changeFrequency: "daily" },
   { path: "/en/", priority: 0.65, changeFrequency: "weekly" },

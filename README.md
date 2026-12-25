@@ -9,7 +9,7 @@ Production: <https://nyelipguide.com> — apex is canonical and `www` permanentl
 ## What is in this repo
 
 - Static-exported **Next.js 16** site (App Router, TypeScript, React 19, Tailwind CSS 4 tooling).
-- 17 indexable pages: four city routes, how to play, score rules and an original score calculator, motorcycle selection, high-score tips, download clarification, FAQ, update log, English guide, about/privacy/service pages.
+- 18 indexable pages: four city routes, how to play, score rules and an original score calculator, motorcycle selection, high-score tips, download clarification, a “Nyelip simulator” search-intent explainer, FAQ, update log, English guide, about/privacy/service pages.
 - Editorial visual system: road-sign typography, custom SVG illustration, self-hosted fonts, no copied game assets.
 - Technical SEO/GEO: unique titles/H1s, canonical URLs, Open Graph/Twitter images, JSON-LD (Article, FAQPage, HowTo, BreadcrumbList, WebSite, Service), `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, and an original social preview image.
 - Optional GA4 and Google site verification via public environment variables; no analytics or ads are hard-coded.

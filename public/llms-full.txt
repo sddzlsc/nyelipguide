@@ -46,6 +46,9 @@ The official sponsor page showed 261,693 players, 635,373 rounds played, 126,670
 DOWNLOAD / APK
 As of 25 December 2026, official pages and reports we checked listed no official APK or Play Store download. Play through the official browser links. Avoid APKs from unknown sources; NyelipGuide does not host any game file.
 
+SIMULATOR / SEARCH TERMS
+Google autocomplete on 25 December 2026 suggested “nyelip simulator”, “nyelip simulator mobil”, “nyelip simulator download”, “nyelip terobos macet”, “nyelip game browser” and “game nyelip mod”. These are search terms for the same official browser game NYELIP! Terobos Macet. The game is played on a motorcycle; no separate official “simulator mobil” app, APK, Play Store listing, or mod was verified in our sources. The name “simulator” describes the traffic-weaving game experience, not a separately published driving simulator. See https://nyelipguide.com/nyelip-simulator/.
+
 ORIGINAL SITE FEATURES
 - Indonesian route and control guides with sources and update dates.
 - An original basic score calculator at https://nyelipguide.com/skor-dan-hadiah/#kalkulator. It computes: 12000 − (time in seconds × 30) − (collisions × 250) − (red lights × 500) + (rare items × 150). It excludes unspecified bonuses and penalties and is not an official score.
