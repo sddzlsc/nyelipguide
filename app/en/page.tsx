@@ -333,6 +333,14 @@ export default function EnglishPage() {
           <FaqList items={enFaqs} />
         </ContentSection>
 
+        <Callout tone="info" title="Need a landing page like this for your product?">
+          <p>
+            The maker of this site builds static SEO landing pages and
+            microsites, starting at US$149.{" "}
+            <Link href="/layanan/en/">See the English service brief →</Link>
+          </p>
+        </Callout>
+
         <section className="sources-block" id="sources">
           <h2>Sources</h2>
           <p className="sources-intro">
