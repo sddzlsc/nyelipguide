@@ -163,7 +163,9 @@ export default function HomePage() {
               <p>
                 Tidak perlu unduh aplikasi. Ada empat rute dengan papan skor
                 terpisah. Satu-satunya rute yang saat ini masuk perhitungan
-                hadiah Rp200.000 adalah TB Simatupang.{" "}
+                hadiah Rp200.000 adalah TB Simatupang. Di pencarian, game ini
+                juga sering disebut{" "}
+                <Link href="/nyelip-simulator/">Nyelip simulator</Link>.{" "}
                 <Link href="/faq/">Lihat FAQ lengkap →</Link>
               </p>
             </div>
