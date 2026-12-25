@@ -21,7 +21,8 @@ export const metadata: Metadata = {
   },
 };
 
-const ISSUES_URL = "https://github.com/sddzlsc/nyelipguide/issues";
+const ISSUES_URL =
+  "https://github.com/sddzlsc/nyelipguide/issues/new?template=layanan.yml";
 
 const serviceFaqs = [
   {
