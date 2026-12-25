@@ -34,7 +34,7 @@ const serviceFaqs = [
   },
   {
     q: "Bagaimana pembayaran dan kepemilikan hasil?",
-    a: "Pembayaran melalui PayPal untuk paket Starter: 50% saat lingkup disetujui dan 50% sebelum handover. Kode sumber dan akses proyek diserahkan ke klien setelah pelunasan. Untuk klien Indonesia, opsi transfer IDR dapat didiskusikan.",
+    a: "Paket Starter dibayar 50% saat lingkup disetujui dan 50% sebelum handover, melalui PayPal atau transfer IDR; opsi lain bisa didiskusikan. Kode sumber dan akses proyek diserahkan ke klien setelah pelunasan.",
   },
   {
     q: "Apakah saya bisa mengubah konten sendiri?",
@@ -197,9 +197,9 @@ export default function ServicePage() {
             pihak ketiga.
           </p>
           <p>
-            Pembayaran melalui <strong>PayPal</strong>: 50% saat lingkup
-            disetujui, 50% sebelum handover. Untuk klien Indonesia, transfer
-            IDR dapat didiskusikan. Saya tidak meminta kata sandi akunmu;
+            Pembayaran 50% saat lingkup disetujui dan 50% sebelum handover,
+            melalui <strong>PayPal</strong> atau transfer IDR; opsi lain bisa
+            didiskusikan. Saya tidak meminta kata sandi akunmu;
             akses diberikan lewat undangan kolaborasi atau cara yang aman.
           </p>
           <div className="hero-actions" style={{ marginTop: "21px" }}>
