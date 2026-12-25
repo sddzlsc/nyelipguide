@@ -4,6 +4,7 @@ import "@fontsource-variable/plus-jakarta-sans/index.css";
 import "@fontsource-variable/jetbrains-mono/index.css";
 import "./globals.css";
 import { Analytics } from "@/components/analytics";
+import { AdSenseScript } from "@/components/adsense";
 import { JsonLd } from "@/components/json-ld";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -97,6 +98,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id">
+      <head>
+        <AdSenseScript />
+      </head>
       <body>
         <a href="#main" className="skip-link">
           Lewati ke konten

@@ -91,13 +91,34 @@ export default function PrivacyPage() {
 
         <ContentSection id="iklan" title="Iklan dan afiliasi">
           <p>
-            Saat halaman ini pertama diterbitkan, NyelipGuide belum
-            menampilkan iklan pihak ketiga. Bila nanti kami bekerja sama
-            dengan jaringan iklan, misalnya Google AdSense, penyedia iklan
-            dapat menggunakan cookie atau pengenal untuk menayangkan dan
-            mengukur iklan. Kami akan memperbarui halaman ini sebelum atau
-            saat iklan mulai dipakai, memberi label pada iklan, dan tidak
+            NyelipGuide sedang mengajukan penggunaan{" "}
+            <strong>Google AdSense</strong>. Kode AdSense sudah dipasang untuk
+            verifikasi dan persiapan, tetapi <strong>iklan baru akan tampil
+            setelah situs disetujui</strong>. Setelah aktif, Google dan
+            mitranya dapat memakai cookie atau pengenal untuk menayangkan,
+            membatasi, dan mengukur iklan berdasarkan kunjungan ke situs ini
+            dan situs lain. Kami akan memberi label pada iklan dan tidak
             sengaja menargetkan anak-anak.
+          </p>
+          <p>
+            Kamu dapat mengatur iklan personal lewat{" "}
+            <a
+              href="https://adssettings.google.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              setelan iklan Google
+            </a>{" "}
+            atau membaca{" "}
+            <a
+              href="https://policies.google.com/technologies/ads"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              cara Google memakai cookie untuk iklan
+            </a>
+            . Memblokir cookie pihak ketiga dapat membuat iklan kurang relevan,
+            tetapi tidak menghalangi akses ke panduan ini.
           </p>
           <p>
             Tautan afiliasi, bila ada, akan diberi keterangan. Kami tidak
