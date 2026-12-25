@@ -3,7 +3,8 @@ import { absoluteUrl } from "@/lib/site";
 
 export const dynamic = "force-static";
 
-const lastModified = new Date("2026-12-25T10:00:00.000Z");
+// Use the build time so sitemap lastmod never claims a future update date.
+const lastModified = new Date();
 
 const paths: Array<{
   path: string;
