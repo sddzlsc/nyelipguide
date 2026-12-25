@@ -12,7 +12,12 @@ import {
   SourceList,
 } from "@/components/page-parts";
 import { SOURCES } from "@/lib/content";
-import { articleSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
+import {
+  articleSchema,
+  breadcrumbSchema,
+  faqSchema,
+  howToSchema,
+} from "@/lib/schema";
 import { OFFICIAL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -56,6 +61,33 @@ export default function SimulatorPage() {
             section: "Simulator",
           }),
           faqSchema(faqs),
+          howToSchema({
+            name: "Cara main Nyelip simulator di browser",
+            description:
+              "Langkah dasar memainkan NYELIP! Terobos Macet di HP atau komputer tanpa mengunduh aplikasi.",
+            steps: [
+              {
+                name: "Pilih rute",
+                text: "Pilih TB Simatupang, Kopo, Tunjungan, atau Medan–Binjai.",
+              },
+              {
+                name: "Isi garasi",
+                text: "Ketik nama panggilan, pilih motor dan kamera, lalu tekan GAS!.",
+              },
+              {
+                name: "Atur gas dan setir",
+                text: "Di komputer gunakan tombol panah; di HP gunakan stik virtual. Tekan V untuk mengganti kamera di komputer.",
+              },
+              {
+                name: "Jaga poin",
+                text: "Hindari tabrakan, lampu merah, dan trotoar; ambil barang langka bila aman.",
+              },
+              {
+                name: "Kirim skor",
+                text: "Setelah finis, tekan Kirim Skor untuk masuk ke papan peringkat rute.",
+              },
+            ],
+          }),
           breadcrumbSchema([
             { name: "Nyelip simulator", path: "/nyelip-simulator/" },
           ]),
