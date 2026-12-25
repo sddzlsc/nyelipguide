@@ -167,6 +167,10 @@ export const CONTROL_ROWS = [
 
 export const GENERAL_FAQ = [
   {
+    q: "Apa arti kata 'nyelip'?",
+    a: "Dalam bahasa Indonesia, 'nyelip' berarti menyelip atau menyusup ke celah sempit. Dalam konteks NYELIP! game, kata itu menggambarkan sepeda motor yang menyelinap di antara kendaraan padat. Padanan deskriptif dalam bahasa Inggris adalah 'weave through traffic' atau 'slip through traffic'.",
+  },
+  {
     q: "Apa itu Nyelip! game?",
     a: "NYELIP! adalah game simulator lalu lintas berbasis browser buatan INSYNTIVE, studio teknologi Indonesia yang didirikan Dhany Indraswara. Pemain mengendarai motor di antara kendaraan, menjaga poin, dan mengirim skor ke papan peringkat rute.",
   },

@@ -31,6 +31,10 @@ export const metadata: Metadata = {
 
 const enFaqs = [
   {
+    q: "What does “nyelip” mean in English?",
+    a: "In Indonesian, nyelip means to slip or weave through a narrow gap. In this game it describes a motorcycle weaving through traffic; “weave through traffic” is a close English description. In the context of the game, NYELIP! is a brand name.",
+  },
+  {
     q: "What is Nyelip! game?",
     a: "NYELIP! is a free browser-based motorcycle game made by Indonesian studio INSYNTIVE. Players weave through traffic, protect their score, and submit it to a city leaderboard. It was popularised by founder Dhany Indraswara in late December 2026.",
   },
