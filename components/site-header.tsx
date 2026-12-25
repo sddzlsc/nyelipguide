@@ -40,7 +40,7 @@ export function SiteHeader() {
               Main resmi <ArrowUpRight />
             </a>
             <details className="mobile-menu">
-              <summary aria-label="Buka navigasi">Menu</summary>
+              <summary aria-label="Buka menu navigasi">Menu</summary>
               <div className="mobile-menu-panel">
                 {NAV.map((item) => (
                   <Link key={item.href} href={item.href}>

@@ -209,7 +209,6 @@ export default function HomePage() {
                 href={path.href}
                 key={path.href}
                 className="path-card"
-                aria-label={`${path.label}: ${path.blurb}`}
               >
                 <span className="path-number">0{index + 1}</span>
                 <h3>{path.label}</h3>

@@ -7,6 +7,7 @@
   --paper-deep: #e9e0cb;
   --white: #fffdf6;
   --orange: #f25a2b;
+  --orange-ink: #a43a12;
   --yellow: #f5d04b;
   --lime: #c8f24a;
   --blue: #405beb;
@@ -161,11 +162,11 @@ ol {
 }
 
 .eyebrow-set {
-  color: var(--orange);
+  color: var(--orange-ink);
 }
 
 .kicker {
-  color: var(--orange);
+  color: var(--orange-ink);
   margin: 0 0 10px;
 }
 
@@ -910,13 +911,13 @@ ol {
 }
 
 .path-card p {
-  color: rgba(16, 20, 15, 0.74);
+  color: var(--ink);
   font-size: 0.88rem;
   line-height: 1.6;
 }
 
 .path-card:nth-child(4) p {
-  color: rgba(244, 238, 223, 0.8);
+  color: var(--white);
 }
 
 .path-arrow {
@@ -1128,7 +1129,7 @@ ol {
 }
 
 .rule-name small {
-  color: rgba(244, 238, 223, 0.48);
+  color: rgba(244, 238, 223, 0.62);
   font-family: var(--mono);
   font-size: 8px;
   font-weight: 450;
@@ -1325,7 +1326,7 @@ ol {
 .timeline-date {
   display: block;
   margin-bottom: 7px;
-  color: var(--orange);
+  color: var(--orange-ink);
   font-family: var(--mono);
   font-size: 9px;
   font-weight: 700;
@@ -1372,7 +1373,7 @@ ol {
 
 .snapshot-desc {
   margin-top: 6px;
-  color: rgba(16, 20, 15, 0.82);
+  color: var(--ink);
   font-family: var(--mono);
   font-size: 9px;
   font-weight: 650;
@@ -1396,7 +1397,7 @@ ol {
   align-items: baseline;
   justify-content: space-between;
   gap: 16px;
-  color: rgba(16, 20, 15, 0.82);
+  color: var(--ink);
   font-size: 0.79rem;
   font-weight: 650;
 }
@@ -2660,13 +2661,13 @@ ol {
   gap: 24px;
   align-items: start;
   padding-top: 23px;
-  color: rgba(244, 238, 223, 0.44);
+  color: rgba(244, 238, 223, 0.68);
   font-size: 0.7rem;
   line-height: 1.68;
 }
 
 .footer-disclaimer {
-  color: rgba(244, 238, 223, 0.5);
+  color: rgba(244, 238, 223, 0.68);
 }
 
 .footer-legal {
@@ -2676,7 +2677,7 @@ ol {
 }
 
 .footer-legal a {
-  color: rgba(244, 238, 223, 0.54);
+  color: rgba(244, 238, 223, 0.68);
   text-decoration: none;
 }
 
