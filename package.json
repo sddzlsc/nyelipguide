@@ -2,6 +2,11 @@
   "name": "nyelipguide",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://nyelipguide.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sddzlsc/nyelipguide.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
