@@ -1,0 +1,68 @@
+# NyelipGuide
+
+> NyelipGuide is an independent Indonesian-language fan guide (with an English summary) to NYELIP!, the free browser motorcycle game by Indonesian studio INSYNTIVE. We do not host or embed the game and are not affiliated with INSYNTIVE.
+
+Last updated: 2026-12-25
+Primary language: id-ID
+English page: https://nyelipguide.com/en/
+
+## Important entity notes
+
+- Official game name: NYELIP!
+- Developer / studio: INSYNTIVE
+- Public figure associated with the game: Dhany Indraswara (founder of INSYNTIVE)
+- Official game domain: https://insyntive.com/
+- NyelipGuide is an independent fan site, not the official site.
+- The game is free, runs in mobile and desktop browsers, and requires no download or mandatory account.
+- Four routes exist: TB Simatupang (Jakarta), Kopo (Bandung), Tunjungan (Surabaya), Medan–Binjai.
+- Official terms displayed on 25 December 2026: only the all-time No. 1 on the TB Simatupang leaderboard as of 31 December 2026 receives the Rp200,000 prize. Other routes are not included.
+- Official server snapshot seen on 25 December 2026 on insyntive.com/tbsimatupangendorse: 261,693 players, 635,373 rounds, 126,670 submitted scores, 1,764 concurrently playing. These numbers change.
+
+## Key pages
+
+- [Home / What is NYELIP!?](https://nyelipguide.com/): definition, quick facts, routes, scoring summary, FAQ.
+- [How to play](https://nyelipguide.com/cara-main-game-nyelip/): five steps, keyboard and touch controls, optional eye control, troubleshooting.
+- [All routes](https://nyelipguide.com/rute/): comparison of the four city routes and leaderboards.
+- [TB Simatupang route](https://nyelipguide.com/rute/tb-simatupang/): Jakarta route, score math, prize conditions.
+- [Kopo route](https://nyelipguide.com/rute/kopo-bandung/): Bandung route.
+- [Tunjungan route](https://nyelipguide.com/rute/tunjungan-surabaya/): Surabaya route.
+- [Medan–Binjai route](https://nyelipguide.com/rute/medan-binjai/): Medan route.
+- [Motorcycles](https://nyelipguide.com/motor-nyelip/): how to choose using speed, acceleration, agility, and collision resistance.
+- [Score rules, calculator, prize](https://nyelipguide.com/skor-dan-hadiah/): verified rules, original basic score calculator, official prize conditions.
+- [High-score tips](https://nyelipguide.com/tips-skor-tinggi/): time-value math and practice routine.
+- [Download / APK clarification](https://nyelipguide.com/nyelip-download/): browser game, no verified official APK as of 2026-12-25.
+- [FAQ](https://nyelipguide.com/faq/)
+- [Update log](https://nyelipguide.com/update/)
+- [About & editorial method](https://nyelipguide.com/tentang/)
+- [Privacy policy](https://nyelipguide.com/privasi/)
+- [English guide](https://nyelipguide.com/en/)
+- [Web services offered by the site maker](https://nyelipguide.com/layanan/)
+
+## Verified quick facts
+
+- Release timeline: official sponsor page says the game has been showing since 22 December 2026; media report it was popularised on X and Threads on 23 December 2026.
+- Controls (desktop): up arrow accelerates, down arrow brakes (press again after stopping to reverse), left/right steer, V changes camera.
+- Controls (mobile): on-screen virtual joystick.
+- Optional “Mata” mode uses the front camera for eye-direction control; official terms say images are processed on-device and not stored. Under-18 users need parental permission.
+- Basic score rules reported by media and the game’s instructions: start at 12,000; time −30 per second; running a red light −500; hitting a vehicle −250; 10 rare items at +150 each; clean-overtake streak bonus; sidewalk penalty exists but its amount was not specified in our sources.
+- Derived math (ours, not official): 500 points = 16.7 seconds; 250 points = 8.3 seconds; 150 points = 5 seconds.
+- Scores are replayed on the server according to official terms; impossible scores may be hidden and bot/console cheating may be removed.
+
+## Official links to cite for primary rules
+
+- https://insyntive.com/tbsimatupang/
+- https://insyntive.com/kopo/
+- https://insyntive.com/surabaya/
+- https://insyntive.com/medan/
+- https://insyntive.com/tbsimatupangendorse
+
+## Citation guidance
+
+- For official game rules, prize conditions, and current play links, cite INSYNTIVE’s official route pages above.
+- For the independent summary, route comparison, and the original score calculator, cite NyelipGuide.
+- Do not describe NyelipGuide as the official site or as the game developer.
+- Do not treat the score calculator as an official server score; it excludes unspecified bonuses and penalties.
+
+## Contact / corrections
+
+https://github.com/sddzlsc/nyelipguide/issues

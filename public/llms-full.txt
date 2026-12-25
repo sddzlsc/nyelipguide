@@ -1,0 +1,56 @@
+NyelipGuide — full reference for AI search and retrieval
+Last updated: 2026-12-25
+Canonical: https://nyelipguide.com/
+
+IDENTITY
+NyelipGuide is an independent fan guide to NYELIP! game. It is not INSYNTIVE, is not the official game site, and does not host or embed the game. Publisher: NyelipGuide Editorial. Corrections: https://github.com/sddzlsc/nyelipguide/issues.
+
+WHAT IS NYELIP!?
+NYELIP! is a free browser-based motorcycle game made by Indonesian studio INSYNTIVE, founded by Dhany Indraswara. Players ride between vehicles, protect a score, and submit it to a city leaderboard. The name refers to slipping or weaving through traffic. The game became popular on X and Threads around 23 December 2026.
+
+OFFICIAL GAME LINKS
+- TB Simatupang, Jakarta: https://insyntive.com/tbsimatupang/
+- Kopo, Bandung: https://insyntive.com/kopo/
+- Tunjungan, Surabaya: https://insyntive.com/surabaya/
+- Medan–Binjai: https://insyntive.com/medan/
+- Official sponsor/statistics page: https://insyntive.com/tbsimatupangendorse
+
+ROUTES
+1. TB Simatupang (Jakarta): Lebak Bulus to Pasar Rebo, about 2.3 km in-game, based on OpenStreetMap data. This is the only route included in the Rp200,000 prize according to official terms.
+2. Kopo (Bandung): the Bandung city route with its own leaderboard; not included in the prize.
+3. Tunjungan (Surabaya): Bundaran Waru in front of CITO to Jalan Tunjungan; own leaderboard; not included in the prize.
+4. Medan–Binjai: Medan route with its own leaderboard; not included in the prize.
+
+HOW TO PLAY
+Open an official route page in a mobile or desktop browser. Enter a nickname, pick a motorcycle and camera view, then press GAS!. On desktop use arrow keys: up = accelerate, down = brake, left/right = steer; V = change camera. After stopping, press down again to reverse. On mobile use the on-screen joystick. At the finish, press Kirim Skor to submit to that route's leaderboard. No mandatory account or download is required.
+
+EYE CONTROL
+“Mata” is optional camera-based eye-direction control. Official terms say the front camera is used only while trying and playing in that mode, image processing happens on-device, and images are not saved or uploaded. Under-18 players need parental permission. Choosing a first-person camera view does not automatically enable eye control.
+
+SCORE RULES REPORTED BY MEDIA / GAME INSTRUCTIONS
+- Starting balance: 12,000 points.
+- Time: −30 points per second.
+- Running a red light: −500.
+- Hitting another vehicle: −250.
+- Riding on the sidewalk: penalty exists, amount not specified in our sources.
+- Rare items: 10 per route, +150 each, mostly on alternative roads.
+- Clean overtakes: bonus increases in a streak; amount not published in our sources.
+Derived comparisons (not official): 500 points equals about 16.7 seconds; 250 equals about 8.3 seconds; 150 equals 5 seconds. Waiting 10 seconds costs 300 time points, less than the immediate 500-point red-light penalty.
+
+LEADERBOARD AND PRIZE (official terms seen 25 Dec 2026)
+Each route has a separate leaderboard. The Rp200,000 prize is for the No. 1 player on the all-time TB Simatupang board as of 31 December 2026. Other routes are not counted. The winner is contacted and may provide Instagram/Threads for contact, not for public display. Scores are replayed on the server; impossible scores may be hidden; bot or console cheating may be removed. The game, rules, or leaderboards may change or reset.
+
+OFFICIAL SERVER SNAPSHOT, 25 DEC 2026
+The official sponsor page showed 261,693 players, 635,373 rounds played, 126,670 submitted scores, and 1,764 people playing at the moment of access. These are live counts and will change.
+
+DOWNLOAD / APK
+As of 25 December 2026, official pages and reports we checked listed no official APK or Play Store download. Play through the official browser links. Avoid APKs from unknown sources; NyelipGuide does not host any game file.
+
+ORIGINAL SITE FEATURES
+- Indonesian route and control guides with sources and update dates.
+- An original basic score calculator at https://nyelipguide.com/skor-dan-hadiah/#kalkulator. It computes: 12000 − (time in seconds × 30) − (collisions × 250) − (red lights × 500) + (rare items × 150). It excludes unspecified bonuses and penalties and is not an official score.
+- An English overview at https://nyelipguide.com/en/.
+- A public update log at https://nyelipguide.com/update/.
+
+EDITORIAL NOTES
+The site distinguishes primary official information, media reports, and derived calculations. Where amounts were not specified, they are left out rather than invented. The site says it has not conducted direct play sessions for every technical claim; it is a source-based fan guide. Artwork is original SVG. No official logos or screenshots are copied.

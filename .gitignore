@@ -1,0 +1,22 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+.husashu-design/
+.huashu-design/
+.DS_Store
+*.log
+
+# Working research is kept in the local workspace, not in the public site repo.
+research/
+ccgxk-group-doc.txt
+search-*.txt
+trends-*.txt
+trends-*.csv
+
+# Unrelated concurrent workspace material / generated type cache
+mobileexcel-audit/
+tsconfig.tsbuildinfo
+next-env.d.ts
