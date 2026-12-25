@@ -9,11 +9,12 @@ Production: <https://nyelipguide.com> — apex is canonical and `www` permanentl
 ## What is in this repo
 
 - Static-exported **Next.js 16** site (App Router, TypeScript, React 19, Tailwind CSS 4 tooling).
-- 19 indexable pages: four city routes, how to play, score rules and an original score calculator, motorcycle selection, high-score tips, download clarification, a “Nyelip simulator” search-intent explainer, FAQ, update log, English guide, about/privacy pages, and Indonesian + English service pages.
+- 17 indexable pages: four city routes, how to play, score rules and an original score calculator, motorcycle selection, high-score tips, download clarification, a “Nyelip simulator” search-intent explainer, FAQ, update log, English guide, and about/privacy pages.
 - Editorial visual system: road-sign typography, custom SVG illustration, self-hosted fonts, no copied game assets.
-- Technical SEO/GEO: unique titles/H1s, canonical URLs, Open Graph/Twitter images, JSON-LD (Article, FAQPage, HowTo, BreadcrumbList, WebSite, Service), `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, and an original social preview image.
+- Technical SEO/GEO: unique titles/H1s, canonical URLs, Open Graph/Twitter images, JSON-LD (Article, FAQPage, HowTo, BreadcrumbList, WebSite), `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, and an original social preview image.
 - GA4 and Google site verification use public environment variables. The AdSense publisher tag (`ca-pub-3849638363928733`) is in the root layout and `public/ads.txt` is live for site review. **No ad units or Auto ads are placed yet** while AdSense is pending.
-- 2026-12-25: AdSense site ownership verified and review requested; GSC sitemap shows 18 URLs, and six priority URLs were submitted for indexing via URL Inspection.
+- 2026-12-25: AdSense site ownership verified and review requested; GSC sitemap shows 17 URLs. Google has confirmed seven indexed pages via URL Inspection.
+- The site is a single-purpose game guide; off-topic service pages and the site-building offer were removed after a focus review.
 
 ## Local development
 
@@ -63,11 +64,6 @@ Copy `.env.example` to `.env.local` for local work. Only `NEXT_PUBLIC_*` values 
 - `scripts/make_og.py` — reproducible OG/favicon/app icon generator (macOS font paths).
 - `components/adsense.tsx` — official AdSense site tag (review pending; no ad units).
 - `public/ads.txt` — AdSense authorised seller record for publisher `pub-3849638363928733`.
-- `.github/ISSUE_TEMPLATE/layanan.yml` — public inquiry form for the site-building service.
-
-## Services
-
-The maker offers static SEO landing pages and product microsites from US$149: <https://nyelipguide.com/layanan/>. Public inquiries go through the [service issue form](https://github.com/sddzlsc/nyelipguide/issues/new?template=layanan.yml). Do not put passwords, OTPs, or sensitive personal data in a public issue.
 
 ## Corrections
 

@@ -125,7 +125,7 @@ export default function AboutPage() {
           </p>
         </ContentSection>
 
-        <ContentSection id="iklan" title="Iklan, afiliasi, dan layanan">
+        <ContentSection id="iklan" title="Iklan, afiliasi, dan kemandirian editorial">
           <p>
             Saat halaman ini diterbitkan, NyelipGuide belum menampilkan iklan
             pihak ketiga. Bila nanti kami memakai jaringan iklan atau tautan
@@ -135,8 +135,7 @@ export default function AboutPage() {
           <p>
             Kami tidak menerima bayaran dari pembuat game atau merek kendaraan
             untuk isi panduan ini. Kami juga tidak menjual peringkat
-            &ldquo;motor terbaik&rdquo;. Halaman layanan menyediakan jasa
-            pembuatan microsite; itu bukan bagian dari penilaian editorial.
+            &ldquo;motor terbaik&rdquo;.
           </p>
         </ContentSection>
 

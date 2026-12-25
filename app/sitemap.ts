@@ -26,8 +26,6 @@ const paths: Array<{
   { path: "/faq/", priority: 0.75, changeFrequency: "weekly" },
   { path: "/update/", priority: 0.65, changeFrequency: "daily" },
   { path: "/en/", priority: 0.65, changeFrequency: "weekly" },
-  { path: "/layanan/", priority: 0.45, changeFrequency: "monthly" },
-  { path: "/layanan/en/", priority: 0.45, changeFrequency: "monthly" },
   { path: "/tentang/", priority: 0.45, changeFrequency: "monthly" },
   { path: "/privasi/", priority: 0.2, changeFrequency: "yearly" },
 ];

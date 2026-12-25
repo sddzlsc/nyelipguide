@@ -44,7 +44,6 @@ export const FOOTER_EXPLORE = [
   { href: "/faq/", label: "FAQ" },
   { href: "/en/", label: "English guide" },
   { href: "/tentang/", label: "Tentang & metode" },
-  { href: "/layanan/", label: "Jasa pembuatan situs" },
 ] as const;
 
 export function absoluteUrl(path = "/") {
