@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 };
 
 const ISSUES_URL =
-  "https://github.com/sddzlsc/nyelipguide/issues/new?template=layanan.yml";
+  "https://github.com/sddzlsc/nyelipguide/issues/new?template=layanan-en.yml";
 
 const serviceFaqs = [
   {
@@ -231,9 +231,9 @@ export default function EnglishServicePage() {
               color: "var(--muted)",
             }}
           >
-            The public issue form labels are in Indonesian. Briefs in English
-            are welcome. Post goals and non-confidential details only — never
-            passwords, OTPs, API keys, or private documents.
+            This opens the public English brief form. Post goals and
+            non-confidential details only — never passwords, OTPs, API keys,
+            or private documents.
           </p>
         </ContentSection>
 

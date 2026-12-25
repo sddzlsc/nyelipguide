@@ -1,0 +1,57 @@
+name: "Order a landing page / SEO microsite (English)"
+description: "Short brief for the Starter package from US$149. Never include passwords or sensitive data."
+title: "[Service] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for considering NyelipGuide. Please share just enough to scope the work.
+        **Never post passwords, one-time codes, API keys, or private documents.**
+        The Starter price is US$149; scope, timing, and payment are confirmed before work starts.
+  - type: input
+    id: business
+    attributes:
+      label: Business or project name
+      placeholder: "Example: Nusantara Coffee"
+    validations:
+      required: true
+  - type: input
+    id: current-site
+    attributes:
+      label: Existing website or social profile (optional)
+      placeholder: "https://..."
+  - type: dropdown
+    id: package
+    attributes:
+      label: Which package are you interested in?
+      options:
+        - "Starter — US$149 (one landing page)"
+        - "Need a larger scope — let's discuss"
+        - "Not sure yet — I have a question"
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Product, audience, and goal of the page
+      placeholder: "What do you offer, who is it for, and what should readers do next?"
+    validations:
+      required: true
+  - type: textarea
+    id: materials
+    attributes:
+      label: Material you already have
+      placeholder: "Copy, logo, photos, domain, or references you like."
+  - type: input
+    id: deadline
+    attributes:
+      label: Target timing (optional)
+      placeholder: "Example: within two weeks"
+  - type: dropdown
+    id: payment
+    attributes:
+      label: Preferred payment option
+      options:
+        - PayPal
+        - IDR bank transfer
+        - Not sure / let's discuss
