@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 const enFaqs = [
   {
     q: "What does “nyelip” mean in English?",
-    a: "In Indonesian, nyelip means to slip or weave through a narrow gap. In this game it describes a motorcycle weaving through traffic; “weave through traffic” is a close English description. In the context of the game, NYELIP! is a brand name.",
+    a: "In Indonesian, nyelip means to slip or weave through a narrow gap. In informal Indonesian it describes someone or a vehicle squeezing through a crowd; it is not an acronym. In this game it describes a motorcycle weaving through traffic; “weave through traffic” is a close English description. NYELIP! is used as a brand name.",
   },
   {
     q: "What is Nyelip! game?",

@@ -168,7 +168,7 @@ export const CONTROL_ROWS = [
 export const GENERAL_FAQ = [
   {
     q: "Apa arti kata 'nyelip'?",
-    a: "Dalam bahasa Indonesia, 'nyelip' berarti menyelip atau menyusup ke celah sempit. Dalam konteks NYELIP! game, kata itu menggambarkan sepeda motor yang menyelinap di antara kendaraan padat. Padanan deskriptif dalam bahasa Inggris adalah 'weave through traffic' atau 'slip through traffic'.",
+    a: "Dalam bahasa Indonesia, 'nyelip' berarti menyelip atau menyusup ke celah sempit. Dalam bahasa gaul sehari-hari, kata ini menggambarkan orang atau kendaraan yang menyelinap di sela-sela keramaian; ini bukan singkatan. Dalam konteks NYELIP! game, kata itu menggambarkan sepeda motor yang menyelinap di antara kendaraan padat. Padanan deskriptif dalam bahasa Inggris adalah 'weave through traffic' atau 'slip through traffic'.",
   },
   {
     q: "Apa itu Nyelip! game?",

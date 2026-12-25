@@ -13,9 +13,9 @@ import { GENERAL_FAQ, PRIMARY_SOURCES } from "@/lib/content";
 import { articleSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "FAQ Nyelip Game: Jawaban Main, Rute, Skor & Hadiah",
+  title: "FAQ Nyelip Game: Arti, Cara Main, Rute, Skor & Hadiah",
   description:
-    "Jawaban atas pertanyaan umum tentang NYELIP!: siapa pembuatnya, cara main, empat rute, aturan skor, hadiah, mode Mata, dan apakah perlu download.",
+    "Jawaban atas pertanyaan umum tentang NYELIP!: arti kata nyelip, siapa pembuatnya, cara main, empat rute, aturan skor, hadiah, mode Mata, dan apakah perlu download.",
   alternates: {
     canonical: "/faq/",
   },
@@ -27,7 +27,7 @@ export default function FaqPage() {
       <JsonLd
         data={[
           articleSchema({
-            title: "FAQ Nyelip Game: Jawaban Main, Rute, Skor & Hadiah",
+            title: "FAQ Nyelip Game: Arti, Cara Main, Rute, Skor & Hadiah",
             description:
               "Pertanyaan umum tentang NYELIP! game dan jawabannya.",
             path: "/faq/",
@@ -40,7 +40,7 @@ export default function FaqPage() {
       <ArticleHero
         crumbs={[{ label: "FAQ" }]}
         kicker="Jawaban singkat"
-        title="FAQ Nyelip Game: Jawaban Main, Rute, Skor & Hadiah"
+        title="FAQ Nyelip Game: Arti, Cara Main, Rute, Skor & Hadiah"
         lead="Pertanyaan yang paling sering muncul saat orang pertama kali mendengar NYELIP!. Kami jawab berdasarkan halaman resmi dan liputan yang bisa dirujuk, bukan desas-desus."
         accent="lime"
       />
