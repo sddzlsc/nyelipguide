@@ -37,7 +37,8 @@ English page: https://nyelipguide.com/en/
 - [About & editorial method](https://nyelipguide.com/tentang/)
 - [Privacy policy](https://nyelipguide.com/privasi/)
 - [English guide](https://nyelipguide.com/en/)
-- [Web services offered by the site maker](https://nyelipguide.com/layanan/)
+- [Web services offered by the site maker (Indonesian)](https://nyelipguide.com/layanan/)
+- [Web services offered by the site maker (English)](https://nyelipguide.com/layanan/en/)
 
 ## Verified quick facts
 

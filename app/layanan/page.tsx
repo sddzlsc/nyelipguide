@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ArrowUpRight } from "@/components/icons";
 import { JsonLd } from "@/components/json-ld";
 import {
@@ -18,6 +19,11 @@ export const metadata: Metadata = {
     "Jasa pembuatan landing page dan microsite SEO untuk game, aplikasi, dan produk digital: Next.js cepat, mobile-first, schema, sitemap, GA4, GSC, deploy Vercel.",
   alternates: {
     canonical: "/layanan/",
+    languages: {
+      "id-ID": "/layanan/",
+      en: "/layanan/en/",
+      "x-default": "/layanan/",
+    },
   },
 };
 
@@ -103,6 +109,9 @@ export default function ServicePage() {
             dengan metadata, schema, sitemap, robots.txt, llms.txt, dan
             kalkulator skor orisinal. Kamu bisa menilai sendiri kecepatan dan
             kerapiannya sebelum memesan.
+          </p>
+          <p>
+            <Link href="/layanan/en/">Read the English service brief →</Link>
           </p>
         </Callout>
 
