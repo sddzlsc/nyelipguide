@@ -130,10 +130,10 @@ export const ROUTES: RouteInfo[] = [
     city: "Bandung",
     code: "BDG",
     name: "Kopo",
-    h1: "Nyelip Kopo Bandung: Terobos Macet, Rute & Papan Skor",
-    metaTitle: "Nyelip Kopo Bandung: Terobos Macet, Rute & Papan Skor",
+    h1: "Nyelip Kopo Bandung: Terobos Macet & Link Resmi INSYNTIVE",
+    metaTitle: "Nyelip Kopo Bandung: Terobos Macet & Link Resmi INSYNTIVE",
     metaDescription:
-      "Panduan rute Nyelip Kopo di Bandung: cara buka rute resmi, kontrol, aturan poin, dan status hadiah. Papan skor Kopo terpisah dari Jakarta.",
+      "Link resmi INSYNTIVE Kopo dan panduan rute Nyelip Kopo Bandung: cara main, kontrol, aturan poin, papan skor. Bukan rute hadiah Jakarta.",
     excerpt:
       "Rute Bandung yang membawa suasana Jalan Kopo ke browser. Papan skornya berdiri sendiri dan tidak masuk hitungan hadiah Jakarta.",
     routeLabel: "Kawasan Kopo, Bandung",
@@ -142,7 +142,7 @@ export const ROUTES: RouteInfo[] = [
     accent: "lime",
     hasPrize: false,
     intro: [
-      "Kopo adalah rute Bandung di NYELIP!. Halaman resmi sudah menyediakan pintu masuknya sendiri, dan papan skornya tidak dicampur dengan Jakarta. Media yang memeriksa game pada 24 Desember menyebut Kopo sebagai salah satu dari empat rute yang bisa dipilih lewat menu kota.",
+      "Kopo adalah rute Bandung di NYELIP! karya INSYNTIVE. Halaman resmi INSYNTIVE Kopo menyediakan pintu masuknya sendiri, dan papan skornya tidak dicampur dengan Jakarta. Media yang memeriksa game pada 24 Desember menyebut Kopo sebagai salah satu dari empat rute yang bisa dipilih lewat menu kota.",
       "Bila kamu sudah mencoba TB Simatupang, Kopo berguna untuk menguji kebiasaan menyelinap di rute lain tanpa mengejar hadiah. Aturan poin dasarnya sama, tetapi ketentuan khusus tiap rute tetap mengikuti halaman resmi.",
     ],
     facts: [
@@ -185,6 +185,10 @@ export const ROUTES: RouteInfo[] = [
       },
     ],
     faqs: [
+      {
+        q: "Apa itu INSYNTIVE Kopo?",
+        a: "Sebutan pencarian untuk halaman resmi rute Kopo milik INSYNTIVE di insyntive.com/kopo/. Halaman itu adalah pintu bermain dan papan skor resmi; NyelipGuide hanya panduan penggemar independen.",
+      },
       {
         q: "Apakah rute Kopo punya papan skor sendiri?",
         a: "Ya. Ketentuan resmi menyatakan papan skor Kopo terpisah dari rute lain.",

@@ -23,7 +23,7 @@ import { OFFICIAL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Nyelip Simulator: Game Motor Browser & Terobos Macet",
   description:
-    "Nyelip simulator adalah sebutan untuk game motor browser gratis NYELIP! Terobos Macet. Bukan APK: main di HP/PC lewat tautan resmi, 4 rute, dan aturan skor.",
+    "Nyelip simulator adalah game motor browser gratis NYELIP! Terobos Macet. Tanpa download atau APK: main di HP/PC lewat tautan resmi, 4 rute, aturan skor.",
   alternates: {
     canonical: "/nyelip-simulator/",
   },
