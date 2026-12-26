@@ -3522,3 +3522,44 @@ ol {
     font-size: 8.5px;
   }
 }
+
+.adsterra-zone {
+  width: min(1040px, calc(100% - 40px));
+  margin: 36px auto 0;
+  padding: 18px 0 10px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+.adsterra-label {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.adsterra-banner-slot {
+  display: flex;
+  justify-content: center;
+  max-width: 100%;
+  margin: 0 auto 18px;
+}
+
+.adsterra-banner-frame {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  height: 250px;
+  border: 0;
+  background: transparent;
+}
+
+.adsterra-native-slot {
+  max-width: 900px;
+  min-height: 1px;
+  margin: 0 auto;
+}

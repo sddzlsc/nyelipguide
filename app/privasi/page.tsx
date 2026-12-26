@@ -48,7 +48,7 @@ export default function PrivacyPage() {
         ]}
       >
         <p>
-          <strong>Terakhir diperbarui:</strong> 25 Desember 2026. Kebijakan
+          <strong>Terakhir diperbarui:</strong> 26 Desember 2026. Kebijakan
           ini berlaku untuk situs NyelipGuide. Situs resmi NYELIP! dan situs
           lain yang ditautkan memiliki kebijakan sendiri.
         </p>
@@ -91,10 +91,26 @@ export default function PrivacyPage() {
 
         <ContentSection id="iklan" title="Iklan dan afiliasi">
           <p>
-            NyelipGuide sedang mengajukan penggunaan{" "}
+            Untuk menutup biaya hosting dan riset, NyelipGuide menampilkan
+            iklan dari <strong>Adsterra</strong>. Adsterra dan mitranya dapat
+            memproses alamat IP, user agent, perkiraan lokasi, halaman yang
+            dibuka, serta interaksi dengan iklan, dan dapat memakai cookie
+            atau pengenal di browser untuk menayangkan, membatasi, dan
+            mengukur iklan. Baca{" "}
+            <a
+              href="https://adsterra.com/privacy-policy-managed/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              kebijakan privasi Adsterra
+            </a>
+            .
+          </p>
+          <p>
+            Kami juga mengajukan penggunaan{" "}
             <strong>Google AdSense</strong>. Kode AdSense sudah dipasang untuk
-            verifikasi dan persiapan, tetapi <strong>iklan baru akan tampil
-            setelah situs disetujui</strong>. Setelah aktif, Google dan
+            verifikasi dan persiapan, tetapi <strong>iklan Google baru akan
+            tampil setelah situs disetujui</strong>. Setelah aktif, Google dan
             mitranya dapat memakai cookie atau pengenal untuk menayangkan,
             membatasi, dan mengukur iklan berdasarkan kunjungan ke situs ini
             dan situs lain. Kami akan memberi label pada iklan dan tidak

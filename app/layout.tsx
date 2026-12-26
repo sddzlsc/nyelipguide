@@ -4,6 +4,7 @@ import "@fontsource-variable/plus-jakarta-sans/index.css";
 import "@fontsource-variable/jetbrains-mono/index.css";
 import "./globals.css";
 import { Analytics } from "@/components/analytics";
+import { AdsterraAds } from "@/components/adsterra-ads";
 import { AdSenseScript } from "@/components/adsense";
 import { JsonLd } from "@/components/json-ld";
 import { SiteFooter } from "@/components/site-footer";
@@ -108,6 +109,7 @@ export default function RootLayout({
         <JsonLd data={websiteSchema()} />
         <SiteHeader />
         <main id="main">{children}</main>
+        <AdsterraAds />
         <SiteFooter />
         <Analytics />
       </body>
