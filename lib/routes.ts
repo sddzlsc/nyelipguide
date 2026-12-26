@@ -47,7 +47,7 @@ export const ROUTES: RouteInfo[] = [
       "Rute pertama yang paling dikenal, satu-satunya rute untuk hadiah Rp200.000, dan pintu masuk paling ramah untuk pemain baru.",
     routeLabel: "Lebak Bulus → Pasar Rebo",
     officialHref: OFFICIAL.tb,
-    officialLabel: "Main rute Jakarta di situs resmi",
+    officialLabel: "Main TB Simatupang di situs resmi INSYNTIVE",
     accent: "orange",
     hasPrize: true,
     intro: [
@@ -138,7 +138,7 @@ export const ROUTES: RouteInfo[] = [
       "Rute Bandung yang membawa suasana Jalan Kopo ke browser. Papan skornya berdiri sendiri dan tidak masuk hitungan hadiah Jakarta.",
     routeLabel: "Kawasan Kopo, Bandung",
     officialHref: OFFICIAL.kopo,
-    officialLabel: "Main rute Bandung di situs resmi",
+    officialLabel: "Main Kopo di situs resmi INSYNTIVE",
     accent: "lime",
     hasPrize: false,
     intro: [
@@ -222,7 +222,7 @@ export const ROUTES: RouteInfo[] = [
       "Rute Surabaya membentang dari Bundaran Waru depan CITO sampai Jalan Tunjungan, dengan papan skor kota sendiri.",
     routeLabel: "Bundaran Waru → Jl. Tunjungan",
     officialHref: OFFICIAL.surabaya,
-    officialLabel: "Main rute Surabaya di situs resmi",
+    officialLabel: "Main Tunjungan di situs resmi INSYNTIVE",
     accent: "blue",
     hasPrize: false,
     intro: [
@@ -299,7 +299,7 @@ export const ROUTES: RouteInfo[] = [
       "Rute terbaru di Sumatera Utara: Medan–Binjai, dengan papan skor sendiri dan pintu masuk resmi terpisah.",
     routeLabel: "Medan → Binjai",
     officialHref: OFFICIAL.medan,
-    officialLabel: "Main rute Medan di situs resmi",
+    officialLabel: "Main Medan–Binjai di situs resmi INSYNTIVE",
     accent: "yellow",
     hasPrize: false,
     intro: [
