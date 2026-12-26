@@ -16,7 +16,7 @@ import { articleSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { OFFICIAL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Nyelip! Game: How to Play, 4 Routes & Score Tips",
+  title: "Nyelip in English: Meaning, How to Play, 4 Routes & Score Tips",
   description:
     "An English guide to NYELIP!, the viral Indonesian browser motorcycle game: how to play on mobile or PC, the four routes, score rules, and the Rp200,000 prize.",
   alternates: {
@@ -76,7 +76,7 @@ export default function EnglishPage() {
       <JsonLd
         data={[
           articleSchema({
-            title: "Nyelip! Game: How to Play, 4 Routes & Score Tips",
+            title: "Nyelip in English: Meaning, How to Play, 4 Routes & Score Tips",
             description:
               "An English guide to NYELIP!, the viral Indonesian browser motorcycle game.",
             path: "/en/",
@@ -90,7 +90,7 @@ export default function EnglishPage() {
       <ArticleHero
         crumbs={[{ label: "English guide" }]}
         kicker="Independent fan guide · updated 25 Dec 2026"
-        title="Nyelip! Game: How to Play, 4 Routes & Score Tips"
+        title="Nyelip in English: Meaning, How to Play, 4 Routes & Score Tips"
         lead="NYELIP! is the Indonesian browser motorcycle game turning Jakarta traffic into a leaderboard challenge. Here is the fast English guide to playing, routes, scoring, and the prize."
         accent="blue"
         readingTime="5 min read"
