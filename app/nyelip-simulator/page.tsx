@@ -46,6 +46,10 @@ const faqs = [
     q: "Apakah ada Nyelip mod atau cheat?",
     a: "Kami tidak menemukan mod resmi dari INSYNTIVE, dan tidak menyediakan file semacam itu. Ketentuan resmi menyebut skor dihitung ulang di server; skor mustahil dapat disembunyikan dan kecurangan, termasuk bot, dapat dihapus. Hindari mod atau APK dari sumber tak dikenal karena berisiko ke perangkatmu.",
   },
+  {
+    q: "Apakah 'nyalip simulator' atau 'nyelipi' itu Nyelip?",
+    a: "Kemungkinan besar ya. Nama resmi yang kami verifikasi adalah NYELIP! Terobos Macet karya INSYNTIVE; 'nyalip simulator', 'nyempil simulator', 'nyelipi', dan 'nyelio' adalah variasi ejaan atau salah ketik yang muncul di pencarian. Situs ini tidak mengelola aplikasi dengan nama-nama varian tersebut.",
+  },
 ];
 
 export default function SimulatorPage() {
@@ -285,7 +289,9 @@ export default function SimulatorPage() {
           <Callout tone="warning" title="Ejaan yang sering tertukar">
             <p>
               Karena nama ini baru populer, orang juga menulis &ldquo;nyelip
-              trobos&rdquo;, &ldquo;nyalip motor&rdquo;, atau &ldquo;nyelipi&rdquo;.
+              trobos&rdquo;, &ldquo;nyalip motor&rdquo;, &ldquo;nyalip
+              simulator&rdquo;, &ldquo;nyempil simulator&rdquo;, &ldquo;nyelipi&rdquo;,
+              atau &ldquo;nyelio&rdquo;.
               Yang dimaksud biasanya NYELIP! Terobos Macet di situs resmi
               INSYNTIVE. Kami tidak memiliki situs atau aplikasi lain dengan
               nama tersebut.
