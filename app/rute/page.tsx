@@ -22,7 +22,7 @@ import { OFFICIAL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Rute Nyelip Game: TB Simatupang, Kopo, Surabaya & Medan",
   description:
-    "Bandingkan empat rute NYELIP!: TB Simatupang Jakarta, Kopo Bandung, Tunjungan Surabaya, dan Medan–Binjai. Papan skor, hadiah Rp200.000, dan pintu masuk resmi.",
+    "Bandingkan 4 rute NYELIP! Terobos Macet karya INSYNTIVE: TB Simatupang, Kopo Bandung, Tunjungan Surabaya, dan Medan–Binjai. Cek papan skor, hadiah, & link resmi.",
   alternates: {
     canonical: "/rute/",
     languages: {
@@ -44,7 +44,7 @@ export default function RoutesPage() {
           articleSchema({
             title: "Rute Nyelip Game: TB Simatupang, Kopo, Surabaya & Medan",
             description:
-              "Bandingkan empat rute NYELIP!: TB Simatupang Jakarta, Kopo Bandung, Tunjungan Surabaya, dan Medan–Binjai.",
+              "Bandingkan 4 rute NYELIP! Terobos Macet: TB Simatupang, Kopo Bandung, Tunjungan Surabaya, dan Medan–Binjai.",
             path: "/rute/",
             section: "Rute",
           }),
