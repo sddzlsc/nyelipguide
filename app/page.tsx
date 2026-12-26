@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     absolute: "Nyelip! Game — Cara Main, 4 Rute & Tips Skor | NyelipGuide",
   },
   description:
-    "Panduan lengkap NYELIP! game: cara main di HP/PC, empat rute, pilihan motor, aturan skor, dan tips menembus macet. Fan guide independen, bukan situs resmi.",
+    "Panduan NYELIP! game: link main resmi, cara main gratis di HP/PC tanpa download, 4 rute terobos macet, motor, skor, dan hadiah Rp200.000. Fan guide independen.",
   alternates: {
     canonical: "/",
     languages: {
